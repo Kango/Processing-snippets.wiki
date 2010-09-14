@@ -3,7 +3,10 @@ Welcome to the Processing-snippets wiki!
 These are small useful snippets. 
 Please feel free to work on it. 
 Best put ready to use functions in it. 
-[[http://processing.org]]
+
+**Ressources:**
+[http://processing.org]
+[http://openprocessing.org]
 
 
 **Main Topics:** 
