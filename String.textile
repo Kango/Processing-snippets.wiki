@@ -1,5 +1,4 @@
 
-
 **Replace a Char in a String At a position** 
 
 void draw () { 
@@ -13,11 +12,11 @@ String ReplaceCharAt(String Word, char ReplacingLetter, int AtPos ) {
 } // func
 
 
-could also be called via: 
+**could also be called via:**
      println("before " + buffer[bufferWritePosition][depth] ) ;
      buffer[bufferWritePosition][depth] = ReplaceCharAt ( buffer[bufferWritePosition][depth], '*', i );
      println("after " + buffer[bufferWritePosition][depth] ) ;      
 
 
-Problem 
+**Problem** 
 No check if String is too short 
