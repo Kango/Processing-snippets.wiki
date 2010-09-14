@@ -9,7 +9,6 @@ Best put ready to use functions in it.
 [[Read more]]
 
 **Ressources:**
-
 For learning and lots of ressources: 
 "processing.org":http://processing.org
 For wonderful sketches: 
@@ -17,7 +16,6 @@ For wonderful sketches:
 
 
 **Main Topics:** 
-
 **Datatypes and related**
 [[HashMap]]
 [[String]]
