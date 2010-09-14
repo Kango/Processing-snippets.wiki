@@ -1,5 +1,4 @@
 
-
 HashMap hm = new HashMap();
 String[] list = { "a", "b", "c", "a", "c", "a", "b", "a", "b" };
 for (int i = 0; i < list.length; i++){  
@@ -15,6 +14,7 @@ hm.put(list[i], val + 1);
 println(hm); 
 
 
+**Comment**
 //I use a bit of "magic" of Java 1.5, which is able to automatically convert, when needed, Integer to int and back (auto-boxing).
 //Note also that instead of checking if a key is there then getting it, I just get it and see if I have a result: it is simpler and faster. 
-          by PhiLho 
+          **by PhiLho** 
