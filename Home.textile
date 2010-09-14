@@ -4,6 +4,6 @@ Main Topics:
 
 Datatypes and related 
 [[HashMap]]
-
+[[String]]
 
 3D and related 
