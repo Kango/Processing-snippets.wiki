@@ -1,8 +1,7 @@
-
 **There have been a few issues with OPENGL.**
 
 A good discussion can befound here: 
-[[http://processing.org/discourse/yabb2/YaBB.pl?num=1259153224]]
+"discussion":http://processing.org/discourse/yabb2/YaBB.pl?num=1259153224
 
 **One user wrote:**
 In my case the problem was in Voltron library (dm.ncl.ac.uk/joescully/voltronlib)
