@@ -6,8 +6,9 @@ A good discussion can befound here:
 **One user wrote:**
 In my case the problem was in Voltron library (dm.ncl.ac.uk/joescully/voltronlib)
 I deleted it and OPENGL now works fine. 
-
+(This seems to be true for others too)
 Then i found problems with Fullscreen libarary. And remove it too. 
+
 
 **Another wrote:**
 The cause was the perspective-command, something like: 
