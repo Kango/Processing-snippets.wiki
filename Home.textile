@@ -1,11 +1,18 @@
-Welcome to the Processing-snippets wiki!
+**Welcome to the Processing-snippets wiki!**
 
 These are small useful snippets. 
 Please feel free to work on it. 
 Best put ready to use functions in it. 
 
+
+**What is it?** 
+[[Read more]]
+
 **Ressources:**
+
+For learning and lots of ressources: 
 "processing.org":http://processing.org
+For wonderful sketches: 
 "openprocessing.org":http://openprocessing.org
 
 
