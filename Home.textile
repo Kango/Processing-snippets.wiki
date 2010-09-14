@@ -1,1 +1,9 @@
 Welcome to the Processing-snippets wiki!
+
+Main Topics: 
+
+Datatypes and related 
+[[HashMap]]
+
+
+3D and related 
