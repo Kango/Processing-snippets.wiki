@@ -1,0 +1,15 @@
+
+**There have been a few issues with OPENGL.**
+
+A good discussion can befound here: 
+[[http://processing.org/discourse/yabb2/YaBB.pl?num=1259153224]]
+
+**One user wrote:**
+In my case the problem was in Voltron library (dm.ncl.ac.uk/joescully/voltronlib)
+I deleted it and OPENGL now works fine. 
+
+Then i found problems with Fullscreen libarary. And remove it too. 
+
+**Another wrote:**
+The cause was the perspective-command, something like: 
+perspective(fov, float(width)/float(height), cameraZ/2.0, cameraZ*2.0); 
