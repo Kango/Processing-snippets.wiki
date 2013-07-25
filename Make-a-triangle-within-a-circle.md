@@ -1,4 +1,4 @@
-simple way to make a triangle inside a circle 
+simple way to make a triangle inside a circle
 
 //
 // ---------------------------------------------------------------
@@ -35,5 +35,3 @@ void draw()
 //
 
 // =====================================================================
-
-
