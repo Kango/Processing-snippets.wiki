@@ -1,5 +1,4 @@
 
-
 simple way to make a triangle inside a circle
 
 
