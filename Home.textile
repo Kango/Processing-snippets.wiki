@@ -21,6 +21,7 @@ For wonderful sketches:
 [[String]]
 
 **2D and related**
+[[Make a triangle within a circle]]
 
 **3D and related**  
 [[OPENGL general issues]] 
