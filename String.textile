@@ -1,19 +1,30 @@
 **Replace a Char in a String At a position** 
 
-void draw () { 
+<pre><code>
+
+</code></pre>void draw () { 
+
  println(ReplaceCharAt("Buljdog",'l',3));
+
 }
 
 String ReplaceCharAt(String Word, char ReplacingLetter, int AtPos ) {        
+
    StringBuffer StringBufferName = new StringBuffer(Word); // Word in which we replace        
+
    StringBufferName.setCharAt( AtPos, ReplacingLetter );    
+
    return (StringBufferName.toString());
+
 } // func
 
 
 **could also be called via:**
+
      println("before " + buffer[bufferWritePosition][depth] ) ;
+
      buffer[bufferWritePosition][depth] = ReplaceCharAt ( buffer[bufferWritePosition][depth], '*', i );
+
      println("after " + buffer[bufferWritePosition][depth] ) ;      
 
 
