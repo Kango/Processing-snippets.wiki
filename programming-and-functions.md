@@ -10,6 +10,7 @@ static sketches are static, meaning they can't show a moving ball or so. They ju
 This is a typical static sketch:
 
 `size(600,600);`
+
 `rect (200,200,30,40);`
 
 You can't have functions in static mode.
@@ -19,14 +20,22 @@ This is a typical Interactive sketch:
 
 	
 `void setup() {`
+
    `size(400, 400);`
+
    `stroke(255);`
+
    `background(192, 64, 0);`
+
  `}`
+
  
  `void draw() {`
+
    `line(150, 25, mouseX, mouseY);`
+
  `}`
+
 
 quote:
 
