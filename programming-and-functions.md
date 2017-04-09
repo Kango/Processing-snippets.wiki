@@ -52,6 +52,9 @@ This quote stems from a tutorial:
 
 https://www.processing.org/tutorials/overview/
 
+
+General rules: 
+
 * In Interactive sketches you can write your own functions (only in interactive sketches).
 
 * setup and draw are Functions. They are built-in functions that are called automatically.
@@ -82,20 +85,25 @@ Let's look at the functions we already know:
 
 	
 `void setup() {`
+
   `size(400, 400);`
+
   `stroke(255);`
+
   `background(192, 64, 0);`
+
 `}`
+
 
 The function setup has
 
-*     a name: setup
+* a name: setup
 
-*     it doesn't receive any parameters. Therefore the brackets ( and ) are empty.
+* it doesn't receive any parameters. Therefore the brackets ( and ) are empty.
 
-*     it doesn't return anything, therefore it says void before it. It returns nothing (empty, void).
+* it doesn't return anything, therefore it says void before it. It returns nothing (empty, void).
 
-*     its text is within { and }
+* its text is within { and }
 
 Your own functions always follow the same structure.
 
@@ -113,20 +121,31 @@ A function never gets called automatically (apart from setup(), draw() and other
 
 	
 `void setup() {`
+
   `size(600, 500);`
+
   `noFill();`
+
   `stroke(255, 200, 120);`
+
   `strokeWeight(3);`
+
 `}`
  
 `void draw() {`
+
   `background(0);`
+
   `rightAngle();`
+
 `}`
  
 `void rightAngle() {`
+
   `line (100, 100, 200, 100);`
+
   `line (200, 100, 200, 200);`
+
 `}`
 
 A function with parameters
@@ -134,20 +153,31 @@ A function with parameters
 A function with parameters is more useful:
 	
 `void setup() {`
+
   `size(600, 500);`
+
   `noFill();`
+
   `stroke(255, 200, 120);`
+
   `strokeWeight(3);`
+
 `}`
  
 `void draw() {`
+
   `background(0);`
+
   `rightAngle(260, 180);`
+
 `}`
  
 `void rightAngle(float startX, float startY) {`
+
   `line (startX, startY, startX+100, startY);`
+
   `line (startX+100, startY, startX+100, startY+100);`
+
 `}`
 
 A function that really returns a result
@@ -156,31 +186,52 @@ Now let's look at a function that really returns something.
 
 	
 `void setup()`
+
 `{`
+
   `// init (runs only once)`
+
   `size(800, 600);`
+
 `} // func`
  
 `void draw()`
+
 `{`
+
   `// runs on and on`
+
   `background(255);`
+
  
   `int a1;`
+
   `// get a value from the function`
+
   `a1 = add( 3, 6);`
+
   `// show the value`
+
   `fill(0);`
+
   `text(a1, 100, 100);`
+
 `} // func`
  
 `int add(int toAdd1, int toAdd2) {`
+
   `int buffer;`
+
   `// we evaluate a result`
+
   `buffer =  toAdd1 + toAdd2;`
+
   `// we return the result`
+
   `return buffer;`
+
 `} // func`
+
 
 `add()` is the function that really returns something. It can receive 2 parameters which are added together. The result is returned.
 
@@ -194,10 +245,10 @@ We have to distinguish where we define the function and where we call the functi
 
 The call of the function must match the definition of the function:
 
-*     Number of parameters (2)
+* Number of parameters (2)
 
-*     Type of parameters (two times int)
+* Type of parameters (two times int)
 
-*     the type of the return value must match the type of a1.
+* the type of the return value must match the type of a1.
 
 We now taught processing a new command: `add()`.
