@@ -30,7 +30,14 @@ This is a typical Interactive sketch:
 
 quote:
 
->     A program written as a list of statements (like the previous examples) is called a static sketch. In a static sketch, a series of functions are used to perform tasks or create a single image without any animation or interaction. Interactive programs are drawn as a series of frames, which you can create by adding functions titled setup() and draw() as shown in the code below. These are built-in functions that are called automatically.
+>     A program written as a list of statements (like the previous examples) 
+>     is called a static sketch. In a static sketch, a series of functions are 
+>     used to perform tasks or create a single image without any animation or 
+>     interaction. Interactive programs are drawn as a series of frames, 
+>     which you can create by adding functions titled setup() and 
+>     draw() as shown in the code below. These are built-in functions 
+>     that are called automatically.
+
 
 This quote stems from a tutorial:
 
