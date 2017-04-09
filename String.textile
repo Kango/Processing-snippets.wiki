@@ -20,12 +20,14 @@ String ReplaceCharAt(String Word, char ReplacingLetter, int AtPos ) {
 
 
 **could also be called via:**
+
 <pre><code>
-</code></pre>println("before " + buffer[bufferWritePosition][depth] ) ;
+println("before " + buffer[bufferWritePosition][depth] ) ;
 
 buffer[bufferWritePosition][depth] = ReplaceCharAt ( buffer[bufferWritePosition][depth], '*', i );
 
 println("after " + buffer[bufferWritePosition][depth] ) ;      
+</code></pre>
 
 
 **Problem** 
