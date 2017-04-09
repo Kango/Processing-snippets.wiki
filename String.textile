@@ -1,8 +1,6 @@
 **Replace a Char in a String At a position** 
 
-<pre><code>
-
-</code></pre>void draw () { 
+<pre><code>void draw () { 
 
  println(ReplaceCharAt("Buljdog",'l',3));
 
@@ -16,7 +14,7 @@ String ReplaceCharAt(String Word, char ReplacingLetter, int AtPos ) {
 
    return (StringBufferName.toString());
 
-} // func
+} // func</code></pre>
 
 
 **could also be called via:**
