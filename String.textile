@@ -21,8 +21,7 @@ String ReplaceCharAt(String Word, char ReplacingLetter, int AtPos ) {
 
 **could also be called via:**
 
-<pre><code>
-println("before " + buffer[bufferWritePosition][depth] ) ;
+<pre><code>println("before " + buffer[bufferWritePosition][depth] ) ;
 
 buffer[bufferWritePosition][depth] = ReplaceCharAt ( buffer[bufferWritePosition][depth], '*', i );
 
