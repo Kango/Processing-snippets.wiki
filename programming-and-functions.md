@@ -52,19 +52,19 @@ This quote stems from a tutorial:
 
 https://www.processing.org/tutorials/overview/
 
-    In Interactive sketches you can write your own functions (only in interactive sketches).
+*     In Interactive sketches you can write your own functions (only in interactive sketches).
 
-        setup and draw are Functions. They are built-in functions that are called automatically.
+*     setup and draw are Functions. They are built-in functions that are called automatically.
 
-        They are required (at least setup is).  
+*     They are required (at least setup is).  
 
-        Nearly all sketches are Interactive sketches.
+*     Nearly all sketches are Interactive sketches.
 
-        You need setup() to write your own functions.
+*     You need setup() to write your own functions.
 
-        We can't have functions inside another function in Java.
+*     We can't have functions inside another function in Java.
 
-        setup() runs once, draw() runs on and on.
+*     setup() runs once, draw() runs on and on.
 
 **What is a function?**
 
