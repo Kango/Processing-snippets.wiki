@@ -95,7 +95,7 @@ Let's look at the functions we already know:
 `}`
 
 
-The function setup has
+**The function setup has**
 
 * a name: setup
 
@@ -111,7 +111,7 @@ Also line() is a function. It receives 4 parameters inside ( and ) and returns n
 
 Also draw() is a function.
 
-A function that just does something
+**A function that just does something**
 
 A function that just does something without getting a parameter or without returning something is rather dumb. Nevertheless it's still recommend since it can structure what happens in draw(): With functions you have defined blocks of code that get called from draw() instead of having endless lines within draw(). The function draw() gets easier to read.
 
@@ -148,7 +148,7 @@ A function never gets called automatically (apart from setup(), draw() and other
 
 `}`
 
-A function with parameters
+**A function with parameters**
 
 A function with parameters is more useful:
 	
@@ -180,7 +180,7 @@ A function with parameters is more useful:
 
 `}`
 
-A function that really returns a result
+**A function that returns a result**
 
 Now let's look at a function that really returns something.
 
