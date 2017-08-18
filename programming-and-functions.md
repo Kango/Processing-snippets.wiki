@@ -3,11 +3,11 @@
 
 Programming is explaining to a computer how to solve a task. Imagine you go on holiday and a friend has to take care of your home and other tasks. You have to explain him what to do. He is very precise but a little dumb. So you have to explain it step by step.
 
-Static sketches and Interactive sketches
+**Static sketches and Interactive sketches**
 
-static sketches are static, meaning they can't show a moving ball or so. They just run once.
+Static sketches are static, meaning they can't show a moving ball or so. They just run once.
 
-This is a typical static sketch:
+This is a typical static sketch in processing:
 
 `size(600,600);`
 
@@ -15,7 +15,7 @@ This is a typical static sketch:
 
 You can't have functions in static mode.
 
-This is a typical Interactive sketch:
+This is a typical _Interactive_ sketch:
 
 
 	
@@ -39,12 +39,12 @@ This is a typical Interactive sketch:
 
 quote:
 
->     A program written as a list of statements (like the previous examples) 
+>     A program written as a list of statements (like the 1st examples) 
 >     is called a static sketch. In a static sketch, a series of functions are 
 >     used to perform tasks or create a single image without any animation or 
->     interaction. Interactive programs are drawn as a series of frames, 
+>     interaction. Interactive sketches are drawn as a series of frames, 
 >     which you can create by adding functions titled setup() and 
->     draw() as shown in the code below. These are built-in functions 
+>     draw() as shown in the 2nd code. These are built-in functions 
 >     that are called automatically.
 
 
@@ -53,7 +53,7 @@ This quote stems from a tutorial:
 https://www.processing.org/tutorials/overview/
 
 
-General rules: 
+**General rules:** 
 
 * In Interactive sketches you can write your own functions (only in interactive sketches).
 
