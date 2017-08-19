@@ -61,11 +61,11 @@ then you can use for-loops to loop over the arrays to display the cats and refle
 That's a huge improvement when you have 100 cats. Instead of having 100 lines ellipse(cat1X,cat1Y,14,14); you only need:
 
 	
-`for(int i=0; i<100; i++) {`
+    for(int i=0; i<100; i++) {`
+        ellipse(catX[i],catY[i],14,14); 
+    }
 
-    `ellipse(catX[i],catY[i],14,14); `
 
-`}`
 
 **solution 3**
 
