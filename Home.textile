@@ -31,6 +31,7 @@ For wonderful sketches:
 
 **Some Essays**
 [[programming and functions]]
+[[Learning-programming]]
 [[Complexity-of-programs]]
 [[Object-Oriented-Programming]]
 [[Variables,-Arrays-and-object-oriented-programming]]
