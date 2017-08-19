@@ -1,8 +1,10 @@
-**A word about Arrays and Object oriented programming**
+**A word about Variables, Arrays and Object oriented programming**
 
-This is basically a summary of the links (from-several-variables-to-arrays etc.) above.
+This is basically a description how a program develops from Variables over the use of Arrays to Object oriented programming.
 
 Let's say you want to make a game for a cat running on the screen. Or have program for your customers or items in your web shop.
+
+**Variables**
 
 You would have variables to represent the cat like:
 	
@@ -43,7 +45,7 @@ ok, now let's say you want to have 3 cats.
 
 Which gives you very long code (for display and reflection you need to copy the lines).
 
-Arrays
+**Arrays**
 
 Next step is to use a arrays here. Since you already have cat1X, cat2X and cat3X, why not make a list out of it? Because this is what arrays are: Lists. Basically you have 3 parallel arrays which hold the data. Think of 3 parallel shopping lists. The 0th (zero) line in all 3 lists holds all data for cat zero, 1st line for cat one etc.:
 
@@ -67,7 +69,7 @@ That's a huge improvement when you have 100 cats. Instead of having 100 lines el
 
 
 
-**solution 3**
+**object oriented programming**
 
 But now let's go on. Some might say it's clumsy to have the data for one cat in three arrays.
 
@@ -113,7 +115,7 @@ So that makes things better readable than with multiple arrays.
     }  
 
 
-See also: 
+**See also:**
 
 From several variables to arrays: http://forum.processing.org/two/discussion/8082/from-several-variables-to-arrays
 From several arrays to classes: http://forum.processing.org/two/discussion/8081/from-several-arrays-to-classes
