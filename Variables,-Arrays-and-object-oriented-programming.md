@@ -7,7 +7,9 @@ Let's say you want to make a game for a cat running on the screen. Or have progr
 You would have variables to represent the cat like:
 	
 `cat1X`
+
 `cat1Y`
+
 `cat1Speed`
 
 This is its position and speed.
@@ -18,16 +20,26 @@ ok, now let's say you want to have 3 cats.
 
 	
 `cat1X`
+
 `cat1Y`
+
 `cat1Speed`
+
  
 `cat2X`
+
 `cat2Y`
+
 `cat2Speed`
  
+
 `cat3X`
+
 `cat3Y`
+
 `cat3Speed`
+
+
 
 Which gives you very long code (for display and reflection you need to copy the lines).
 
@@ -38,8 +50,11 @@ Next step is to use a arrays here. Since you already have cat1X, cat2X and cat3X
 
 	
 `int catX= new int[3];`
+
 `int catY = new int[3];`
+
 `int castSpeed = new int[3];`
+
 
 then you can use for-loops to loop over the arrays to display the cats and reflect the cats and change their data.
 
@@ -47,7 +62,9 @@ That's a huge improvement when you have 100 cats. Instead of having 100 lines el
 
 	
 `for(int i=0; i<100; i++) {`
+
     `ellipse(catX[i],catY[i],14,14); `
+
 `}`
 
 **solution 3**
@@ -62,19 +79,22 @@ You already have the data for one cat :
 
 	
 `cat1X`
+
 `cat1Y`
+
 `cat1Speed`
+
 
 now we make a class Cat that holds those in one package:
 
 	
-`class Cat {`
- 
-    `int x; `
-    `int y;`
-    `int speed;`
- 
-`} // end of class`
+    class Cat {
+     
+        int x; 
+        int y;
+        int speed;
+         
+    } // end of class
 
 you can add here also the function display() etc. inside the class. So it's all in one neat package class Cat.
 
@@ -88,9 +108,9 @@ Now you can make an array from that class:
 So that makes things better readable than with multiple arrays.
 
 	
-`for(int i=0; i<100; i++) {`
-    `cats[i].display(); `
-`}  `
+    for(int i=0; i<100; i++) {
+        cats[i].display(); 
+    }  
 
 
 See also: 
