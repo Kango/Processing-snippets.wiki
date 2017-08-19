@@ -115,10 +115,10 @@ So that makes things better readable than with multiple arrays.
 
 See also: 
 
-    From several variables to arrays: http://forum.processing.org/two/discussion/8082/from-several-variables-to-arrays
-    From several arrays to classes: http://forum.processing.org/two/discussion/8081/from-several-arrays-to-classes
+From several variables to arrays: http://forum.processing.org/two/discussion/8082/from-several-variables-to-arrays
+From several arrays to classes: http://forum.processing.org/two/discussion/8081/from-several-arrays-to-classes
 
-    https://forum.processing.org/two/discussion/8093/technical-faq
+https://forum.processing.org/two/discussion/8093/technical-faq
 
 
 
