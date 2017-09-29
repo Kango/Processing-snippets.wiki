@@ -2,7 +2,7 @@
 
 This is basically a description how a program develops from Variables over the use of Arrays to Object oriented programming.
 
-Let's say you want to make a game for a cat running on the screen. Or have program for your customers or items in your web shop.
+Let's say you want to make a game for a cat running on the screen. (Or have a program for your customers or items in your web shop.)
 
 **Variables**
 
@@ -118,11 +118,16 @@ So that makes things better readable than with multiple arrays.
 **See also:**
 
 From several variables to arrays: http://forum.processing.org/two/discussion/8082/from-several-variables-to-arrays
+
 From several arrays to classes: http://forum.processing.org/two/discussion/8081/from-several-arrays-to-classes
+
+Both are part of: 
 
 https://forum.processing.org/two/discussion/8093/technical-faq
 
+See also: 
 
+https://www.processing.org/tutorials/objects/
 
 
 
