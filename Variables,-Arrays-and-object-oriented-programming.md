@@ -16,7 +16,29 @@ You would have variables to represent the cat like:
 
 This is its position and speed.
 
-Then you can easily display the cat, reflect it on the screen border etc.
+Then you can easily display the cat, reflect it on the screen border etc.:
+
+
+
+        
+        int cat1X; 
+        int cat1Y;
+        int cat1Speed=3;
+        
+        void setup() {
+          size(400, 400);
+          background(90);
+        }
+        
+        void draw() {
+          background(90);
+          ellipse(cat1X, cat1Y, 11, 11); 
+          cat1X = cat1X+cat1Speed;
+        }
+        
+
+
+
 
 ok, now let's say you want to have 3 cats.
 
@@ -45,17 +67,57 @@ ok, now let's say you want to have 3 cats.
 
 Which gives you very long code (for display and reflection you need to copy the lines).
 
+
+        
+        int cat1X=16;
+        int cat1Y=16; 
+        int cat1Speed=3; 
+        
+        
+        float cat2X=0; 
+        int cat2Y=30;
+        float cat2Speed=1.2;
+        
+        
+        float cat3X=0;
+        int cat3Y=60; 
+        float cat3Speed=2.1;
+        
+        void setup() {
+          size(400, 400);
+          background(90);
+        }
+        
+        void draw() {
+          background(90);
+        
+          // #1
+          ellipse(cat1X, cat1Y, 11, 11); 
+          cat1X = cat1X+cat1Speed;
+        
+          // #2
+          ellipse(cat2X, cat2Y, 11, 11); 
+          cat2X = cat2X+cat2Speed;
+        
+          // #3
+          ellipse(cat3X, cat3Y, 11, 11); 
+          cat3X = cat3X+cat3Speed;
+        }
+        
+
+That's getting rather long and a lot of lines and even blocks look similar. 
+
 **Arrays**
 
 Next step is to use a arrays here. Since you already have cat1X, cat2X and cat3X, why not make a list out of it? Because this is what arrays are: Lists. Basically you have 3 parallel arrays which hold the data. Think of 3 parallel shopping lists. The 0th (zero) line in all 3 lists holds all data for cat zero, 1st line for cat one etc.:
 
 
 	
-`int catX= new int[3];`
+`int[] catX= new int[3];`
 
-`int catY = new int[3];`
+`int[] catY = new int[3];`
 
-`int castSpeed = new int[3];`
+`int[] castSpeed = new int[3];`
 
 
 then you can use for-loops to loop over the arrays to display the cats and reflect the cats and change their data.
@@ -68,6 +130,36 @@ That's a huge improvement when you have 100 cats. Instead of having 100 lines el
     }
 
 
+
+Example Code as full sketch: 
+
+
+
+        float[] catX= new float[3];
+        int[] catY = new int[3];
+        float[] catSpeed = new float[3];
+        
+        void setup() {
+          size(400, 400);
+          background(90);
+        
+          // init data
+          for (int i=0; i<3; i++) {
+            catY[i] = 30 + i*30;
+            catSpeed[i]=random(1, 3);
+          }
+        }
+        
+        void draw() {
+          background(90);
+        
+          for (int i=0; i<3; i++) {
+            ellipse(catX[i], catY[i], 14, 14);
+            catX[i] = catX[i]+catSpeed[i];
+          }
+        }
+        
+        
 
 **object oriented programming**
 
