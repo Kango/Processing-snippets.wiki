@@ -1,6 +1,6 @@
 ## Auto-format your code
 
-Use ctrl-t often to auto-format your code in processing
+Use ctrl-t often to auto-format your code in processing. Also save and run often. To run often makes sure you always have a working version, so errors can not grow inside your code. 
 
 
 ## Order of a Processing sketch
@@ -16,6 +16,8 @@ By convention, the order of a Processing sketch is usually:
 This is true of almost every example in the reference, tutorials, examples, library examples, and most sketches on this forum.
 
 If you have a method that works for you and is consistent, you can use it -- just be aware that others may be very confused reading your code if you put global variables halfway down your code.
+
+Use comments often. 
 
 ## Naming conventions
 
