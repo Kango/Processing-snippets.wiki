@@ -17,6 +17,16 @@ This is true of almost every example in the reference, tutorials, examples, libr
 
 If you have a method that works for you and is consistent, you can use it -- just be aware that others may be very confused reading your code if you put global variables halfway down your code.
 
+## Naming conventions
+
+All **class Names** start with a Capital like 'class Figure' or 'FigureShape'. 
+
+**Variables** are starting with a small letter: figure. Also, you can write a Capital **inside** a word if you glue words: successfulfigure is better written as successfulFigure. 
+
+**Constants** are all captial, for glue words with _ : STRENGTH or FIGURE_STRENGTH.
+
+When you have a class Ball and an array or ArrayList of that, note _singular and plural_: 
+Ball[] balls; 
 
 ## How to post in the processing forum. 
 
