@@ -1,4 +1,4 @@
-# Auto-format
+## Auto-format your code
 
 Use ctrl-t often to auto-format your code in processing
 
