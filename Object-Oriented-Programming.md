@@ -15,12 +15,12 @@ Otherwise (without the OOP architecture) you would have variables for the car an
 
 With OOP you can have the properties and the functions responsible for these in a neat package called class Car. Very good. See above.
 
-`class Car {`
-    `color CarC;`
-    `float Carxpos;`
-    `float Carypos;`
-    `float Carxspeed;`
-`}`
+    class Car {
+        color CarC;
+        float Carxpos;
+        float Carypos;
+        float Carxspeed;
+    }
 
 
 A class represents the blueprint for creating car(s). A single car is called an object. 
