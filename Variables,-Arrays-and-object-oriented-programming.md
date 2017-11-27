@@ -24,8 +24,8 @@ Then you can easily display the cat, reflect it on the screen border etc.:
 
 
         
-        int cat1X; 
-        int cat1Y;
+        int cat1X=0; 
+        int cat1Y=40;
         int cat1Speed=3;
         
         void setup() {
