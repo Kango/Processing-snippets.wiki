@@ -207,6 +207,60 @@ So that makes things better readable than with multiple arrays.
     }  
 
 
+**Full Code**
+
+Here is the full code: 
+
+
+    
+    Cat[] cats= new Cat[3];
+    
+    void setup() {
+      size(400, 400);
+      background(90);
+    
+      // init data cats
+      for (int i=0; i<3; i++) {
+        cats[i] = new Cat (30 + i*30, 30 + i*55, random(1, 3));
+      }
+    }//func
+    
+    void draw() {
+      background(90);
+    
+      //display cats 
+      for (int i=0; i<3; i++) {
+        cats[i].displayAndMove();
+      }
+    }//func
+    
+    // ==========================================
+    
+    class Cat {
+    
+      // class for one cat
+    
+      int x; 
+      int y;
+      float speed;
+    
+      // constructor
+      Cat(int xTemp, int yTemp, 
+        float speedTemp) {
+        x=xTemp;
+        y=yTemp;
+    
+        speed=speedTemp;
+      }// constructor
+    
+      void displayAndMove() {
+        ellipse(x, y, 14, 14);
+        x+=speed;
+      }//method
+    } // end of class
+    
+
+
 **See also:**
 
 From several variables to arrays: http://forum.processing.org/two/discussion/8082/from-several-variables-to-arrays
