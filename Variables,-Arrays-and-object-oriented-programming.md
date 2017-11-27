@@ -1,6 +1,9 @@
 **A word about Variables, Arrays and Object oriented programming**
 
-This is basically a description how a program develops from Variables over the use of Arrays to Object oriented programming.
+This is basically a description how a program develops 
+* from Variables 
+* over the use of Arrays 
+* to Object oriented programming.
 
 Let's say you want to make a game for a cat running on the screen. (Or have a program for your customers or items in your web shop.)
 
