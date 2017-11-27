@@ -15,6 +15,14 @@ Otherwise (without the OOP architecture) you would have variables for the car an
 
 With OOP you can have the properties and the functions responsible for these in a neat package called class Car. Very good. See above.
 
+`class Car {`
+    `color CarC;`
+    `float Carxpos;`
+    `float Carypos;`
+    `float Carxspeed;`
+`}`
+
+
 A class represents the blueprint for creating car(s). A single car is called an object. 
 
 When invoking a 2nd car you use the same class but with different values for the properties. So the car is the cookie but the class is the cookie maker. When we invoke a car from the class we say we instantiate one object (real item) from the class (the abstract idea of the item).
