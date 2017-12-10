@@ -32,6 +32,8 @@ Ball[] balls;
 
 ## How to post in the processing forum. 
 
+Best is to hit _ctrl-t_ in processing first before copy paste into the forum (https://forum.processing.org). 
+
 You can edit your post (click the small gear and the 'Edit').
 
 How to format Code: 
@@ -40,4 +42,4 @@ How to format Code:
 
 * select (highlight) entire code with the mouse
 
-* hit ctrl-o OR click the small C in the command bar
+* hit _ctrl-o_ OR click the small **C** in the command bar
