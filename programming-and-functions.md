@@ -9,9 +9,11 @@ Static sketches are static, meaning they can't show a moving ball or so. They ju
 
 This is a typical static sketch in processing:
 
-`size(600,600);`
+     size(600,600);
+     rect (200,200,30,40);
+     
 
-`rect (200,200,30,40);`
+
 
 You can't have functions in static mode.
 
