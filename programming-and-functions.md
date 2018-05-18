@@ -20,23 +20,16 @@ You can't have functions in static mode.
 This is a typical _Interactive_ sketch:
 
 
-	
-`void setup() {`
-
-   `size(400, 400);`
-
-   `stroke(255);`
-
-   `background(192, 64, 0);`
-
- `}`
-
- 
- `void draw() {`
-
-   `line(150, 25, mouseX, mouseY);`
-
- `}`
+  	
+    void setup() {
+      size(400, 400);
+      stroke(255);
+      background(192, 64, 0);
+    }
+       
+    void draw() {
+      line(150, 25, mouseX, mouseY);
+    }
 
 
 quote:
@@ -86,15 +79,11 @@ Again, it receives some values (the parameters), works with them and returns a v
 Let's look at the functions we already know:
 
 	
-`void setup() {`
-
-  `size(400, 400);`
-
-  `stroke(255);`
-
-  `background(192, 64, 0);`
-
-`}`
+    void setup() { 
+      size(400, 400);
+      stroke(255);
+      background(192, 64, 0);
+    }
 
 
 **The function setup has**
