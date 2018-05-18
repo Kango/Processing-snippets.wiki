@@ -111,117 +111,72 @@ The function rightAngle() is declared after draw() and is called in draw().
 A function never gets called automatically (apart from setup(), draw() and other in-build functions of processing).
 
 	
-`void setup() {`
-
-  `size(600, 500);`
-
-  `noFill();`
-
-  `stroke(255, 200, 120);`
-
-  `strokeWeight(3);`
-
-`}`
- 
-`void draw() {`
-
-  `background(0);`
-
-  `rightAngle();`
-
-`}`
- 
-`void rightAngle() {`
-
-  `line (100, 100, 200, 100);`
-
-  `line (200, 100, 200, 200);`
-
-`}`
+   void setup() {
+     size(600, 500);
+     noFill();
+     stroke(255, 200, 120);
+     strokeWeight(3);
+   }
+     
+   void draw() { 
+     background(0);
+     rightAngle();
+   } 
+       
+   void rightAngle() {
+     line (100, 100, 200, 100);
+     line (200, 100, 200, 200);
+   }
 
 **A function with parameters**
 
 A function with parameters is more useful:
 	
-`void setup() {`
-
-  `size(600, 500);`
-
-  `noFill();`
-
-  `stroke(255, 200, 120);`
-
-  `strokeWeight(3);`
-
-`}`
- 
-`void draw() {`
-
-  `background(0);`
-
-  `rightAngle(260, 180);`
-
-`}`
- 
-`void rightAngle(float startX, float startY) {`
-
-  `line (startX, startY, startX+100, startY);`
-
-  `line (startX+100, startY, startX+100, startY+100);`
-
-`}`
+   void setup() {
+     size(600, 500);
+     noFill();
+     stroke(255, 200, 120);
+     strokeWeight(3);
+   }
+           
+   void draw() {
+     background(0);
+     rightAngle(260, 180);
+   }
+       
+   void rightAngle(float startX, float startY) {
+     line (startX, startY, startX+100, startY);
+     line (startX+100, startY, startX+100, startY+100);
+   }
 
 **A function that returns a result**
 
 Now let's look at a function that really returns something.
 
 	
-`void setup()`
-
-`{`
-
-  `// init (runs only once)`
-
-  `size(800, 600);`
-
-`} // func`
- 
-`void draw()`
-
-`{`
-
-  `// runs on and on`
-
-  `background(255);`
-
- 
-  `int a1;`
-
-  `// get a value from the function`
-
-  `a1 = add( 3, 6);`
-
-  `// show the value`
-
-  `fill(0);`
-
-  `text(a1, 100, 100);`
-
-`} // func`
- 
-`int add(int toAdd1, int toAdd2) {`
-
-  `int buffer;`
-
-  `// we evaluate a result`
-
-  `buffer =  toAdd1 + toAdd2;`
-
-  `// we return the result`
-
-  `return buffer;`
-
-`} // func`
+    void setup() {
+       // init (runs only once)
+       size(800, 600);
+    } // func`
+           
+    void draw() {
+      // runs on and on
+      background(255); 
+      int a1;
+      // get a value from the function 
+      a1 = add( 3, 6);
+      // show the value
+      fill(0);
+      text(a1, 100, 100);
+    } // func
+         
+    int add(int toAdd1, int toAdd2) {  // start of function 
+      int buffer;
+      // we evaluate a result
+      buffer =  toAdd1 + toAdd2;
+      // we return the result
+      return buffer;
+    } // func
 
 
 `add()` is the function that really returns something. It can receive 2 parameters which are added together. The result is returned.
