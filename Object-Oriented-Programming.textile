@@ -14,13 +14,14 @@ float Carxspeed;
 
 With OOP you can have the properties and the functions responsible for these in a neat package called class Car. Very good. See above.
 
+<pre><code>
     class Car {
         color CarC;
         float Carxpos;
         float Carypos;
         float Carxspeed;
     }
-
+    </code></pre>
 
 A class represents the blueprint for creating car(s). A single car is called an object. 
 
