@@ -1,20 +1,24 @@
 **Code:**
+<pre><code>
 String filename = "foo.txt";
 File f = new File(dataPath(filename));
 if (f.exists()){  
-// do something
+    // do something
 } 
-
+</code></pre>
 
 
 **If you need to look in a specific subdirectory, try:**
 
 Code:
-String filename = "foo.txt";
-File f = new File(dataPath("/subdirectory/" + filename));
-if (f.exists()) {  
-// do something
-}
+
+<pre><code>
+  String filename = "foo.txt";
+  File f = new File(dataPath("/subdirectory/" + filename));
+  if (f.exists()) {  
+    // do something
+  }
+</code></pre>
 
 **by clone45**
 "see":http://processing.org/discourse/yabb2/YaBB.pl?num=1196028323
