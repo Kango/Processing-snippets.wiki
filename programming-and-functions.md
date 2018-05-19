@@ -111,43 +111,43 @@ The function rightAngle() is declared after draw() and is called in draw().
 A function never gets called automatically (apart from setup(), draw() and other in-build functions of processing).
 
 	
-   void setup() {
-     size(600, 500);
-     noFill();
-     stroke(255, 200, 120);
-     strokeWeight(3);
-   }
-     
-   void draw() { 
-     background(0);
-     rightAngle();
-   } 
-       
-   void rightAngle() {
-     line (100, 100, 200, 100);
-     line (200, 100, 200, 200);
-   }
+    void setup() {
+      size(600, 500);
+      noFill();
+      stroke(255, 200, 120);
+      strokeWeight(3);
+    }
+      
+    void draw() { 
+      background(0);
+      rightAngle();
+    } 
+        
+    void rightAngle() {
+      line (100, 100, 200, 100);
+      line (200, 100, 200, 200);
+    }
 
 **A function with parameters**
 
 A function with parameters is more useful:
 	
-   void setup() {
-     size(600, 500);
-     noFill();
-     stroke(255, 200, 120);
-     strokeWeight(3);
-   }
-           
-   void draw() {
-     background(0);
-     rightAngle(260, 180);
-   }
-       
-   void rightAngle(float startX, float startY) {
-     line (startX, startY, startX+100, startY);
-     line (startX+100, startY, startX+100, startY+100);
-   }
+    void setup() {
+      size(600, 500);
+      noFill();
+      stroke(255, 200, 120);
+      strokeWeight(3);
+    }
+            
+    void draw() {
+      background(0);
+      rightAngle(260, 180);
+    }
+        
+    void rightAngle(float startX, float startY) {
+      line (startX, startY, startX+100, startY);
+      line (startX+100, startY, startX+100, startY+100);
+    }
 
 **A function that returns a result**
 
