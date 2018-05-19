@@ -11,11 +11,11 @@ Let's say you want to make a game for a cat running on the screen. (Or have a pr
 
 You would have variables to represent the cat like:
 	
-`cat1X`
 
-`cat1Y`
 
-`cat1Speed`
+      cat1X
+      cat1Y
+      cat1Speed
 
 This is its position and speed.
 
@@ -46,25 +46,17 @@ Then you can easily display the cat, reflect it on the screen border etc.:
 ok, now let's say you want to have 3 cats.
 
 	
-`cat1X`
-
-`cat1Y`
-
-`cat1Speed`
-
- 
-`cat2X`
-
-`cat2Y`
-
-`cat2Speed`
- 
-
-`cat3X`
-
-`cat3Y`
-
-`cat3Speed`
+      cat1X
+      cat1Y
+      cat1Speed
+       
+      cat2X
+      cat2Y
+      cat2Speed
+       
+      cat3X
+      cat3Y
+      cat3Speed
 
 
 
@@ -116,11 +108,9 @@ Next step is to use a arrays here. Since you already have cat1X, cat2X and cat3X
 
 
 	
-`int[] catX= new int[3];`
-
-`int[] catY = new int[3];`
-
-`int[] castSpeed = new int[3];`
+      int[] catX= new int[3];
+      int[] catY = new int[3];
+      int[] castSpeed = new int[3];
 
 
 then you can use for-loops to loop over the arrays to display the cats and reflect the cats and change their data.
@@ -175,11 +165,9 @@ Here you need object oriented programming. The entire cat in the slot of the arr
 You already have the data for one cat :
 
 	
-`cat1X`
-
-`cat1Y`
-
-`cat1Speed`
+      cat1X
+      cat1Y
+      cat1Speed
 
 
 now we make a class Cat that holds those in one package:
