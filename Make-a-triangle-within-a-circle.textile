@@ -1,6 +1,6 @@
 simple way to make a triangle inside a circle
 
-
+<pre><code>
 //
 void setup()
 {
@@ -34,3 +34,5 @@ void draw()
 //
 
 // ==================================================================
+</code></pre>
+
