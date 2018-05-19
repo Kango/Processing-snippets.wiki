@@ -4,13 +4,12 @@ The thing about classes or OOP is that with a class you can have an item like a 
 
 Otherwise (without the OOP architecture) you would have variables for the car and functions responsible for these car variables just somewhere in your code:
 
-`color CarC;`
-
-`float Carxpos;`
-
-`float Carypos;`
-
-`float Carxspeed;`
+<pre><code>
+color CarC;
+float Carxpos;
+float Carypos;
+float Carxspeed;
+</code></pre>
 
 
 With OOP you can have the properties and the functions responsible for these in a neat package called class Car. Very good. See above.
