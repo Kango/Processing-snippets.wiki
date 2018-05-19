@@ -1,0 +1,114 @@
+
+**What is box and rect?**
+
+First, you need to know that box() other than rect() is drawn always on the origin (0,0,0 in 3D space), meaning that half of its width is in the negative area, same for its height and for its depth. So the number in the brackets after box (its parameters) don't signify the position (as for rect()) but the size of it (if you use only one number / parameter, it means same size for width, height and depth, 3 numbers would be different width, height and depth of the box).
+
+**What is 3D space all about?**
+
+Both sketches below are in 3D space. The idea of 3D space is that you draw not on a canvas but inside a box / room where you can place stuff further away (away from you, into the screen depth). The idea is that the first parameter is x (you move something left right on the table surface e.g.), the 2nd y is the height (you move something up and down **above** the table) and the 3rd z is that you move something back and forth on the table surface.
+
+Please note that with translate we nearly never use Z in the examples above (Z is just 0). We only use Z with the big gray box in the center in translate.
+
+**Rotation**
+
+Now the important bit is that each rotation takes place around the origin too. That means that in 2D space we need to place the rect() on the origin to make it rotate around itself (its own center) as in rect(-20,-20,40,40); the translation to the right position must take place with the command translate() then before rotate.
+
+The examples use rotateY, which is a rotation around the y-axis, what makes the rotated box just stay on the table surface with y staying the same and x and z being changed by the rotation. There is also rotateX and rotateZ of course - try it out!
+
+**Planet**
+
+As you see the only box that rotates like a planet is the blue one. Here you see a 2nd (3rd) translate after rotate: translate(123, 0); which makes it turn around another point than itself like a planet does.
+
+
+
+**rotation around itself**
+<pre><code>
+float a;                          // Angle of rotation
+float offset = PI/24.0;             // Angle offset between boxes
+int num = 12;                     // Number of boxes
+color[] colors = new color[num];  // Colors of each box
+color safecolor;
+ 
+boolean pink = true;
+ 
+void setup() 
+{ 
+  size(640, 360, P3D);
+  //  noStroke();  
+  for (int i=0; i<num; i++) {
+    colors[i] = color(255 * (i+1)/num);
+  }
+  lights();
+} 
+ 
+ 
+void draw() 
+{     
+  background(0, 0, 26);
+ 
+  lights(); 
+  translate(width/2, height/2);
+  a += 0.01;   
+ 
+  //for (int i = 0; i < num; i++) {
+  pushMatrix();
+  fill(colors[1]);
+  rotateY(a + offset*1);
+  //rotateX(a/2 + offset*i);
+  box(200);
+  popMatrix();
+  //}
+} 
+</code></pre>
+
+
+**sketch with one blue planet and a red sun**
+
+<pre><code>
+float a;         // Angle of rotation 1
+float a2;       // Angle of rotation 2
+ 
+void setup() 
+{ 
+  size(940, 760, P3D);
+} 
+ 
+void draw() 
+{     
+  background(0, 0, 26);
+  lights(); 
+ 
+  // big gray box in the center 
+  pushMatrix();
+  translate(width/2, height/2, -922);
+  fill(188);
+  rotateY(a);
+  box(200);
+  popMatrix();
+ 
+  // red box
+  pushMatrix();
+  translate(width/2, height/2, 0);
+  translate(200, 230, 0 );
+  fill(255, 2, 2);
+  rotateY(a2);
+  box(20);
+  popMatrix();
+ 
+  // blue box 
+  pushMatrix();
+  translate(width/2, height/2, 0);
+  translate(200, 230, 0);
+  fill(2, 2, 255);
+  rotateY(a2);
+  translate(123, 0, 0); 
+  box(20);
+  popMatrix();
+ 
+  // increase angles 
+  a += 0.01;
+  a2 += 0.053;
+} 
+</code></pre>
+
+
