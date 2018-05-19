@@ -1,7 +1,9 @@
 
+
+
 Example 
 
-      
+      <pre><code>      
       HashMap hm = new HashMap();
       String[] list = { "a", "b", "c", "a", "c", "a", "b", "a", "b" };
                
@@ -16,6 +18,7 @@ Example
       }
           
       println(hm); 
+      </code></pre>
 
 
 **Comment**
