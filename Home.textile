@@ -19,6 +19,7 @@ For wonderful sketches:
 **Datatypes and related**
 [[HashMap]]
 [[String]]
+[[PVector related]]
 
 **2D and related**
 [[Make a triangle within a circle]]
