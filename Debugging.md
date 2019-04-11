@@ -9,9 +9,10 @@ There are different basic kinds of errors:
 
 
 Run regularly. 
+
 When an error occurs: 
-The last part that was changed is guilty for the error.
-The error is not always in the line that processing indicates. 
+* The last part that was changed is guilty for the error.
+* The error is not always in the line that processing indicates. 
 
 Use **ctrl-t** regularly - it gives you auto-format and auto indents. 
 Check the indents. When something is wrong you probably forgot a bracket } 
