@@ -19,6 +19,8 @@ Check the indents. When something is wrong you probably forgot a bracket }
 
 Use `println` to see where processing is going. Sometimes you think a function A is wrong but in fact the function is never called due to an error in the section that calls the function. To find this error just place a `println("here 1");` in function A. 
 
+I encourage you to work in small steps. Instead of writing your entire program and then trying to run it, try to write one small part at a time. Then it’s much easier to catch bugs.
+
 Processing 3 comes with Debugging functions, see 
 
 https://vimeo.com/140134398
