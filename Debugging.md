@@ -6,6 +6,8 @@ There are different basic kinds of errors:
 * The sketch runs but does something else than you intended
 
 **General advice**
+
+
 Run regularly. 
 When an error occurs: 
 The last part that was changed is guilty for the error.
