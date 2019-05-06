@@ -16,6 +16,9 @@ So a sketch is about modularization. That makes code more readable and understan
 
 The approach of using states is also a powerful approach to tackle bigger problems. A state tells you always what to do; e.g. present a start screen, show a rect with a random color, show a red rectangle, show a score screen...
 
+Then turn to OOP and objects and also use multiple tabs. 
+Make sure your setup and draw are reasonably short and split long functions into smaller one. 
+
 So basically follow what the sketch is doing step by step, take pen and paper if your like and follow in which state we are and what values the variables currently have. The function draw runs approx. 60 times per second so each line is executed very often, but because of the state system always the correct lines. 
 
 It's a matter of practice really.
