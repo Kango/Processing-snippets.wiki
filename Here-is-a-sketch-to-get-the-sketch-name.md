@@ -1,6 +1,8 @@
 
 
-Remark to the sketch name: Avoid having a sketch name that is equal to a class name in the sketch 
+**Remark about the sketch name**
+
+Avoid having a sketch name that is equal to a class name in the sketch 
 
 **Here is a sketch to get the sketch name**
 
