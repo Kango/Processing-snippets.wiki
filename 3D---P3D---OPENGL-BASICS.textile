@@ -5,9 +5,8 @@ First, you need to know that box() other than rect() is drawn always on the orig
 
 **What is 3D space all about?**
 
-Both sketches below are in 3D space. The idea of 3D space is that you draw not on a canvas but inside a box / room where you can place stuff further away (away from you, into the screen depth). The idea is that the first parameter is x (you move something left right on the table surface e.g.), the 2nd y is the height (you move something up and down **above** the table) and the 3rd z is that you move something back and forth on the table surface.
-
-Please note that with translate we nearly never use Z in the examples above (Z is just 0). We only use Z with the big gray box in the center in translate.
+Both sketches below are in 3D space. The idea of 3D space is that you draw not on a canvas but inside a box / room where you can place stuff further away (away from you, into the screen depth) or nearer. Imagine the room as a table on which you place things: 
+The idea is that the first parameter is x (you move something left right on the table surface e.g.), the 2nd y is the height (you move something up and down **above** the table) and the 3rd z is that you move something back and forth on the table surface.
 
 **Rotation**
 
