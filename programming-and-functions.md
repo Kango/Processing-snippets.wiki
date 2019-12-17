@@ -94,11 +94,11 @@ Let's look at the functions we already know:
 
 * it doesn't return anything, therefore it says void before it. It returns nothing (empty, void).
 
-* its text is within { and }
+* its text/body is within { and }
 
 Your own functions always follow the same structure.
 
-Also line() is a function. It receives 4 parameters inside ( and ) and returns nothing (void). It just does something, drawing the line according to its parameters. Hence the parameters are very important.
+Also line() is a function. It receives 4 parameters inside the brackets ( and ) and returns nothing (void). It just does something, drawing the line according to its parameters. Hence the parameters are very important.
 
 Also draw() is a function.
 
